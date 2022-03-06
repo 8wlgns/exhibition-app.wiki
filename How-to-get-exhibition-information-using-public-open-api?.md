@@ -1,0 +1,63 @@
+- 한국문화정보원_공연전시정보조회서비스 : https://www.data.go.kr/data/15000120/openapi.do
+- 분야별공연/전시목록조회 서비스URL : 
+http://www.culture.go.kr/openapi/rest/publicperformancedisplays/realm?serviceKey='인코딩된서비스코드'&sido='서울'&realmCode='D000'& from='20220305'&to='20220605'
+  응답 예)
+
+```
+<response>
+<comMsgHeader>
+<RequestMsgID/>
+<ResponseTime>2022-03-06 14:05:00.50</ResponseTime>
+<ResponseMsgID/>
+<SuccessYN>Y</SuccessYN>
+<ReturnCode>00</ReturnCode>
+<ErrMsg>NORMAL SERVICE.</ErrMsg>
+</comMsgHeader>
+<msgBody>
+<totalCount>3</totalCount>
+<cPage>1</cPage>
+<rows>10</rows>
+<realmCode>D000</realmCode>
+<sido>서울</sido>
+<from>20220305</from>
+<to>20220605</to>
+<sortStdr>1</sortStdr>
+<perforList>
+<seq>170058</seq>
+<title>63빌딩 63아트 미술관 에릭요한슨</title>
+<startDate>20210916</startDate>
+<endDate>20220306</endDate>
+<place>아쿠아플라넷63</place>
+<realmName>미술</realmName>
+<area>서울</area>
+<thumbnail>http://www.culture.go.kr/upload/rdf/21/08/rdf_2021082715415950996.jpg</thumbnail>
+<gpsX>126.93989972502868</gpsX>
+<gpsY>37.519661537488574</gpsY>
+</perforList>
+<perforList>
+<seq>173549</seq>
+<title>[BTS X Futura] HUMBLE SOULS</title>
+<startDate>20211130</startDate>
+<endDate>20220529</endDate>
+<place>HYBE INSIGHT</place>
+<realmName>미술</realmName>
+<area>서울</area>
+<thumbnail>http://www.culture.go.kr/upload/rdf/21/11/rdf_2021111913292645184.jpg</thumbnail>
+<gpsX>126.96419541622363</gpsX>
+<gpsY>37.52453681595855</gpsY>
+</perforList>
+<perforList>
+<seq>185859</seq>
+<title>S프로젝트_Connected Tunnel</title>
+<startDate>20211221</startDate>
+<endDate>20220531</endDate>
+<place>소마미술관 2관</place>
+<realmName>미술</realmName>
+<area>서울</area>
+<thumbnail>http://www.culture.go.kr/upload/rdf/21/12/rdf_2021122217222952126.png</thumbnail>
+<gpsX>127.118184522722</gpsX>
+<gpsY>37.5168648654617</gpsY>
+</perforList>
+</msgBody>
+</response>
+```
