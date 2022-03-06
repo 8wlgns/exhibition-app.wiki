@@ -1,4 +1,6 @@
 - 한국문화정보원_공연전시정보조회서비스 : https://www.data.go.kr/data/15000120/openapi.do
+  (회원가입 & 로그인 후 api 서비스 사용을 위한 신청이 필요합니다.)
+
 - 분야별공연/전시목록조회 서비스URL : 
 http://www.culture.go.kr/openapi/rest/publicperformancedisplays/realm?serviceKey='인코딩된서비스코드'&sido='서울'&realmCode='D000'& from='20220305'&to='20220605'
   응답 예)
